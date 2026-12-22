@@ -1,0 +1,1324 @@
+KIDS Assembler: exports KIDS components as JSON
+
+**KIDS**:ZZKJSON 1.0^
+
+**INSTALL NAME**
+ZZKJSON 1.0
+"BLD",1,0)
+ZZKJSON 1.0^^0^3261222^y
+"BLD",1,1,0)
+^^1^1^3261222^
+"BLD",1,1,1,0)
+Exports KIDS components as JSON files. Start with D EN^ZZKJSON.
+"BLD",1,4,0)
+^9.64PA^^
+"BLD",1,6.3)
+1
+"BLD",1,"KRN",0)
+^9.67PA^779.2^20
+"BLD",1,"KRN",.4,0)
+.4
+"BLD",1,"KRN",.401,0)
+.401
+"BLD",1,"KRN",.402,0)
+.402
+"BLD",1,"KRN",.403,0)
+.403
+"BLD",1,"KRN",.5,0)
+.5
+"BLD",1,"KRN",.84,0)
+.84
+"BLD",1,"KRN",3.6,0)
+3.6
+"BLD",1,"KRN",3.8,0)
+3.8
+"BLD",1,"KRN",9.2,0)
+9.2
+"BLD",1,"KRN",9.8,0)
+9.8
+"BLD",1,"KRN",9.8,"NM",0)
+^9.68A^4^4
+"BLD",1,"KRN",9.8,"NM",1,0)
+ZZKJSON^^0^B33790763
+"BLD",1,"KRN",9.8,"NM",2,0)
+ZZKJSON1^^0^B37134158
+"BLD",1,"KRN",9.8,"NM",3,0)
+ZZKJSON2^^0^B24363715
+"BLD",1,"KRN",9.8,"NM",4,0)
+ZZKJSON3^^0^B58006699
+"BLD",1,"KRN",9.8,"NM","B","ZZKJSON",1)
+
+"BLD",1,"KRN",9.8,"NM","B","ZZKJSON1",2)
+
+"BLD",1,"KRN",9.8,"NM","B","ZZKJSON2",3)
+
+"BLD",1,"KRN",9.8,"NM","B","ZZKJSON3",4)
+
+"BLD",1,"KRN",19,0)
+19
+"BLD",1,"KRN",19.1,0)
+19.1
+"BLD",1,"KRN",101,0)
+101
+"BLD",1,"KRN",409.61,0)
+409.61
+"BLD",1,"KRN",771,0)
+771
+"BLD",1,"KRN",779.2,0)
+779.2
+"BLD",1,"KRN",870,0)
+870
+"BLD",1,"KRN",8989.51,0)
+8989.51
+"BLD",1,"KRN",8989.52,0)
+8989.52
+"BLD",1,"KRN",8994,0)
+8994
+"BLD",1,"KRN","B",.4,.4)
+
+"BLD",1,"KRN","B",.401,.401)
+
+"BLD",1,"KRN","B",.402,.402)
+
+"BLD",1,"KRN","B",.403,.403)
+
+"BLD",1,"KRN","B",.5,.5)
+
+"BLD",1,"KRN","B",.84,.84)
+
+"BLD",1,"KRN","B",3.6,3.6)
+
+"BLD",1,"KRN","B",3.8,3.8)
+
+"BLD",1,"KRN","B",9.2,9.2)
+
+"BLD",1,"KRN","B",9.8,9.8)
+
+"BLD",1,"KRN","B",19,19)
+
+"BLD",1,"KRN","B",19.1,19.1)
+
+"BLD",1,"KRN","B",101,101)
+
+"BLD",1,"KRN","B",409.61,409.61)
+
+"BLD",1,"KRN","B",771,771)
+
+"BLD",1,"KRN","B",779.2,779.2)
+
+"BLD",1,"KRN","B",870,870)
+
+"BLD",1,"KRN","B",8989.51,8989.51)
+
+"BLD",1,"KRN","B",8989.52,8989.52)
+
+"BLD",1,"KRN","B",8994,8994)
+
+"MBREQ")
+0
+"QUES","XPF1",0)
+Y
+"QUES","XPF1","??")
+^D REP^XPDH
+"QUES","XPF1","A")
+Shall I write over your |FLAG| File
+"QUES","XPF1","B")
+YES
+"QUES","XPF1","M")
+D XPF1^XPDIQ
+"QUES","XPF2",0)
+Y
+"QUES","XPF2","??")
+^D DTA^XPDH
+"QUES","XPF2","A")
+Want my data |FLAG| yours
+"QUES","XPF2","B")
+YES
+"QUES","XPF2","M")
+D XPF2^XPDIQ
+"QUES","XPI1",0)
+YO
+"QUES","XPI1","??")
+^D INHIBIT^XPDH
+"QUES","XPI1","A")
+Want KIDS to INHIBIT LOGONs during the install
+"QUES","XPI1","B")
+NO
+"QUES","XPI1","M")
+D XPI1^XPDIQ
+"QUES","XPM1",0)
+PO^VA(200,:EM
+"QUES","XPM1","??")
+^D MG^XPDH
+"QUES","XPM1","A")
+Enter the Coordinator for Mail Group '|FLAG|'
+"QUES","XPM1","B")
+
+"QUES","XPM1","M")
+D XPM1^XPDIQ
+"QUES","XPO1",0)
+Y
+"QUES","XPO1","??")
+^D MENU^XPDH
+"QUES","XPO1","A")
+Want KIDS to Rebuild Menu Trees Upon Completion of Install
+"QUES","XPO1","B")
+NO
+"QUES","XPO1","M")
+D XPO1^XPDIQ
+"QUES","XPZ1",0)
+Y
+"QUES","XPZ1","??")
+^D OPT^XPDH
+"QUES","XPZ1","A")
+Want to DISABLE Scheduled Options, Menu Options, and Protocols
+"QUES","XPZ1","B")
+NO
+"QUES","XPZ1","M")
+D XPZ1^XPDIQ
+"QUES","XPZ2",0)
+Y
+"QUES","XPZ2","??")
+^D RTN^XPDH
+"QUES","XPZ2","A")
+Want to MOVE routines to other CPUs
+"QUES","XPZ2","B")
+NO
+"QUES","XPZ2","M")
+D XPZ2^XPDIQ
+"RTN")
+4
+"RTN","ZZKJSON")
+0^1^B33790763
+"RTN","ZZKJSON",1,0)
+ZZKJSON ;KIDS ASSEMBLER - Export KIDS components as JSON ;12/22/2026
+"RTN","ZZKJSON",2,0)
+ ;;1.0;KIDS ASSEMBLER;;Dec 22, 2026;Build 1
+"RTN","ZZKJSON",3,0)
+ ; D EN^ZZKJSON                        asks for everything
+"RTN","ZZKJSON",4,0)
+ ; S X=$$BUILD^ZZKJSON(NAME,DIR)       a build defined on this system
+"RTN","ZZKJSON",5,0)
+ ; S X=$$FILE^ZZKJSON(PATH,FILE,DIR)   a KIDS host file, not installed; a build name
+"RTN","ZZKJSON",6,0)
+ ;                                     as 4th parameter takes just that build
+"RTN","ZZKJSON",7,0)
+ ; S X=$$TG^ZZKJSON(ROOT,DIR)          a transport global, such as
+"RTN","ZZKJSON",8,0)
+ ;                                     $NA(^XTMP("XPDI",XPDA)) once loaded
+"RTN","ZZKJSON",9,0)
+ ; Each returns the number of files written, or -1^reason.
+"RTN","ZZKJSON",10,0)
+ ; DIR must exist. Routines are written as .m, everything else as .json.
+"RTN","ZZKJSON",11,0)
+ ; Nothing is installed and no VistA file is changed. The pre-transportation routine
+"RTN","ZZKJSON",12,0)
+ ; of a build is not run; if yours matters, make the transport global with KIDS and use $$TG.
+"RTN","ZZKJSON",13,0)
+ Q
+"RTN","ZZKJSON",14,0)
+ ;
+"RTN","ZZKJSON",15,0)
+EN ;interactive
+"RTN","ZZKJSON",16,0)
+ N DIC,DIR,DIRUT,DTOUT,DUOUT,DIROUT,X,Y,ZZD,ZZF,ZZN,ZZP,ZZS
+"RTN","ZZKJSON",17,0)
+ S DIR(0)="S^B:Build on this system;H:KIDS host file",DIR("A")="Extract from",DIR("B")="B"
+"RTN","ZZKJSON",18,0)
+ D ^DIR Q:$D(DIRUT)  S ZZS=Y K DIR
+"RTN","ZZKJSON",19,0)
+ I ZZS="B" S DIC=9.6,DIC(0)="AEMQ" D ^DIC Q:Y<1  S ZZN=$P(Y,U,2)
+"RTN","ZZKJSON",20,0)
+ I ZZS="H" D  Q:$D(DIRUT)
+"RTN","ZZKJSON",21,0)
+ . S DIR(0)="F^1:200",DIR("A")="Directory of the KIDS file" D ^DIR Q:$D(DIRUT)  S ZZP=Y
+"RTN","ZZKJSON",22,0)
+ . S DIR("A")="File name" D ^DIR Q:$D(DIRUT)  S ZZF=Y
+"RTN","ZZKJSON",23,0)
+ K DIR S DIR(0)="F^1:200",DIR("A")="Write the JSON files to directory" D ^DIR Q:$D(DIRUT)  S ZZD=Y
+"RTN","ZZKJSON",24,0)
+ I ZZS="B" S X=$$BUILD(ZZN,ZZD)
+"RTN","ZZKJSON",25,0)
+ E  S X=$$FILE(ZZP,ZZF,ZZD)
+"RTN","ZZKJSON",26,0)
+ W !!,$S(X<0:"Stopped: "_$P(X,U,2,9),1:X_" files written to "_ZZD)
+"RTN","ZZKJSON",27,0)
+ Q
+"RTN","ZZKJSON",28,0)
+ ;
+"RTN","ZZKJSON",29,0)
+BUILD(NAME,DIR) ;export a build from file 9.6, using Kernel's own transport code
+"RTN","ZZKJSON",30,0)
+ N X
+"RTN","ZZKJSON",31,0)
+ K ^TMP("ZZKJ",$J) S X=$$BLD(NAME,DIR) K ^TMP("ZZKJ",$J)
+"RTN","ZZKJSON",32,0)
+ Q X
+"RTN","ZZKJSON",33,0)
+ ;
+"RTN","ZZKJSON",34,0)
+BLD(NAME,DIR) ;one build, or each build of a multi-package
+"RTN","ZZKJSON",35,0)
+ N CNT,DA,I,X,Z
+"RTN","ZZKJSON",36,0)
+ S DA=+$O(^XPD(9.6,"B",$E(NAME,1,50),0)),Z=$G(^XPD(9.6,DA,0))
+"RTN","ZZKJSON",37,0)
+ I $P(Z,U)'=NAME Q "-1^No build named "_NAME
+"RTN","ZZKJSON",38,0)
+ I $P(Z,U,3)=2 Q "-1^A global package has no components"
+"RTN","ZZKJSON",39,0)
+ S CNT=$$ONE(DA,NAME,DIR) Q:CNT<0 CNT
+"RTN","ZZKJSON",40,0)
+ I $P(Z,U,3)=1 S I=0 F  S I=$O(^XPD(9.6,DA,10,I)) Q:'I  D  Q:CNT<0
+"RTN","ZZKJSON",41,0)
+ . S X=$P($G(^XPD(9.6,DA,10,I,0)),U) Q:X=""  S X=$$BLD(X,DIR),CNT=$S(X<0:X,1:CNT+X)
+"RTN","ZZKJSON",42,0)
+ Q CNT
+"RTN","ZZKJSON",43,0)
+ ;
+"RTN","ZZKJSON",44,0)
+ONE(XPDA,XPDNM,DIR) ;transport global for one build, exported and then removed
+"RTN","ZZKJSON",45,0)
+ N DIERR,I,J,NEW,P,RES,T,V,X,XPD,XPDERR,XPDFMSG,XPDGREF,XPDSEQ,XPDSIZ,XPDSIZA,XPDT,XPDVER,Y,Y0,Z
+"RTN","ZZKJSON",46,0)
+ L +^XPD(9.6,XPDA):5 E  Q "-1^Someone is editing "_XPDNM
+"RTN","ZZKJSON",47,0)
+ S T=$NA(^TMP("ZZKJ",$J,"SAVE")) K @T
+"RTN","ZZKJSON",48,0)
+ ; keep anything already there: a transport global, and the checksums Kernel notes in the build
+"RTN","ZZKJSON",49,0)
+ M @T@("X")=^XTMP("XPDT",XPDA) K ^XTMP("XPDT",XPDA)
+"RTN","ZZKJSON",50,0)
+ S I=0 F  S I=$O(^XPD(9.6,XPDA,"KRN",I)) Q:'I  S J=0 F  S J=$O(^XPD(9.6,XPDA,"KRN",I,"NM",J)) Q:'J  S:$D(^(J,0))#2 @T@("N",I,J)=^(0)
+"RTN","ZZKJSON",51,0)
+ ; a build that was never transported has no build number, and Kernel's loader needs one
+"RTN","ZZKJSON",52,0)
+ S NEW='$D(^XPD(9.6,XPDA,6.3)) S:NEW ^XPD(9.6,XPDA,6.3)=1
+"RTN","ZZKJSON",53,0)
+ S XPDT=1,XPDT(1)=XPDA_U_XPDNM,XPDT("DA",XPDA)=1,XPDGREF="^XTMP(""XPDT"","_XPDA_",""TEMP"")"
+"RTN","ZZKJSON",54,0)
+ S P=$P(^XPD(9.6,XPDA,0),U,2),XPDVER=$S(P:$$VER^XPDUTL(XPDNM)_U_$$PKG^XPDUTL(XPDNM),1:"")
+"RTN","ZZKJSON",55,0)
+ S RES="-1^Kernel could not collect "_XPDNM D COLLECT
+"RTN","ZZKJSON",56,0)
+ S I=0 F  S I=$O(@T@("N",I)) Q:'I  S J=0 F  S J=$O(@T@("N",I,J)) Q:'J  S ^XPD(9.6,XPDA,"KRN",I,"NM",J,0)=@T@("N",I,J)
+"RTN","ZZKJSON",57,0)
+ K:NEW ^XPD(9.6,XPDA,6.3)
+"RTN","ZZKJSON",58,0)
+ K ^XTMP("XPDT",XPDA) M ^XTMP("XPDT",XPDA)=@T@("X") K @T
+"RTN","ZZKJSON",59,0)
+ L -^XPD(9.6,XPDA)
+"RTN","ZZKJSON",60,0)
+ Q RES
+"RTN","ZZKJSON",61,0)
+ ;
+"RTN","ZZKJSON",62,0)
+COLLECT ;runs under an error trap, so that ONE always puts back what it set aside
+"RTN","ZZKJSON",63,0)
+ N $ESTACK,$ETRAP
+"RTN","ZZKJSON",64,0)
+ S $ETRAP="S RES=""-1^""_XPDNM_"": ""_$$EC^%ZOSV Q:$ESTACK&$QUIT 0 Q:$ESTACK  S $ECODE="""" Q"
+"RTN","ZZKJSON",65,0)
+ F X="DD^XPDTC","KRN^XPDTC","QUES^XPDTC","INT^XPDTC" D @X Q:$D(XPDERR)
+"RTN","ZZKJSON",66,0)
+ Q:$D(XPDERR)
+"RTN","ZZKJSON",67,0)
+ D HEAD S RES=$$OUT($NA(^XTMP("XPDT",XPDA)),DIR)
+"RTN","ZZKJSON",68,0)
+ Q
+"RTN","ZZKJSON",69,0)
+ ;
+"RTN","ZZKJSON",70,0)
+HEAD ;build and package sections. BLD^XPDTC would also update the Package file, so it is not called
+"RTN","ZZKJSON",71,0)
+ N G,I,N,V
+"RTN","ZZKJSON",72,0)
+ S G=$NA(^XTMP("XPDT",XPDA))
+"RTN","ZZKJSON",73,0)
+ M @G@("BLD",XPDA)=^XPD(9.6,XPDA)
+"RTN","ZZKJSON",74,0)
+ S @G@("VER")=$$VERSION^XPDUTL("XU")_U_$$VERSION^XPDUTL("VA FILEMAN"),@G@("MBREQ")=0
+"RTN","ZZKJSON",75,0)
+ I 'P S $P(@G@("BLD",XPDA,0),U,2)="" Q
+"RTN","ZZKJSON",76,0)
+ S $P(@G@("BLD",XPDA,0),U,2)=$P($G(^DIC(9.4,P,0)),U) Q:'$D(^DIC(9.4,P,0))
+"RTN","ZZKJSON",77,0)
+ S @G@("PKG",P,-1)="1^1",V=^DIC(9.4,P,0) S:$P(V,U,4) $P(V,U,4)=$P($G(^DIC(9.2,+$P(V,U,4),0)),U) S @G@("PKG",P,0)=V
+"RTN","ZZKJSON",78,0)
+ S @G@("PKG",P,22,0)="^"_$P($G(^DD(9.4,22,0)),U,2)_"^1^1"
+"RTN","ZZKJSON",79,0)
+ S V=$$VER^XPDUTL(XPDNM),I=+$O(^DIC(9.4,P,22,"B",V,0)) S:'I I=+$O(^DIC(9.4,P,22,"B",+V,0))
+"RTN","ZZKJSON",80,0)
+ I XPDNM'["*" D  Q
+"RTN","ZZKJSON",81,0)
+ . F N=1,5,7,"DEV","VERSION" M @G@("PKG",P,N)=^DIC(9.4,P,N)
+"RTN","ZZKJSON",82,0)
+ . I I M @G@("PKG",P,22,1)=^DIC(9.4,P,22,I) Q
+"RTN","ZZKJSON",83,0)
+ . S @G@("PKG",P,22,1,0)=V_U_$P(^XPD(9.6,XPDA,0),U,4)
+"RTN","ZZKJSON",84,0)
+ S @G@("PKG",P,22,1,0)=$G(^DIC(9.4,P,22,I,0),V)
+"RTN","ZZKJSON",85,0)
+ S @G@("PKG",P,22,1,"PAH",1,0)=$P(XPDNM,"*",3)_U_$P(^XPD(9.6,XPDA,0),U,4)
+"RTN","ZZKJSON",86,0)
+ S N=$O(^XPD(9.6,XPDA,1,0)) M:N @G@("PKG",P,22,1,"PAH",1,1)=^XPD(9.6,XPDA,1)
+"RTN","ZZKJSON",87,0)
+ Q
+"RTN","ZZKJSON",88,0)
+ ;
+"RTN","ZZKJSON",89,0)
+FILE(PATH,FNAME,DIR,ONLY) ;read a KIDS host file the way XPDIL does, then export every build in it
+"RTN","ZZKJSON",90,0)
+ N BLD,CNT,END,ERR,I,NAME,POP,ROOT,T,X,Y
+"RTN","ZZKJSON",91,0)
+ K ^TMP("ZZKJ",$J) S T=$NA(^TMP("ZZKJ",$J,"READ")),ONLY=$G(ONLY)
+"RTN","ZZKJSON",92,0)
+ D OPEN^%ZISH("ZZKJR",PATH,FNAME,"R") I $G(POP) Q "-1^Cannot open "_PATH_FNAME
+"RTN","ZZKJSON",93,0)
+ S (BLD,END,I)=0,ERR="" U IO
+"RTN","ZZKJSON",94,0)
+ F I=1:1 D RD(.X) Q:END!($E(X,1,8)="**KIDS**")
+"RTN","ZZKJSON",95,0)
+ I END S ERR="Not a KIDS file"
+"RTN","ZZKJSON",96,0)
+ I ERR="",$E(X,1,15)="**KIDS**GLOBALS" S ERR="A global distribution has no components"
+"RTN","ZZKJSON",97,0)
+ I ERR="" F  D RD(.X) Q:END!(X="**INSTALL NAME**")
+"RTN","ZZKJSON",98,0)
+ I ERR="" F  Q:END!(X'="**INSTALL NAME**")  D
+"RTN","ZZKJSON",99,0)
+ . D RD(.NAME) S BLD=BLD+1,@T@(BLD)=NAME,ROOT=$E($NA(@T@(BLD)),1,$L($NA(@T@(BLD)))-1)_","
+"RTN","ZZKJSON",100,0)
+ . F  D RD(.X) Q:END!(X="**INSTALL NAME**")!(X="**END**")  D RD(.Y) Q:END  S:'$$LIT(X) ERR="Not a KIDS subscript: "_X,END=2 Q:END  S @(ROOT_X)=Y
+"RTN","ZZKJSON",101,0)
+ D CLOSE^%ZISH("ZZKJR")
+"RTN","ZZKJSON",102,0)
+ ; nothing in the file is ever run
+"RTN","ZZKJSON",103,0)
+ I ERR="",END S ERR="The file ends too early"
+"RTN","ZZKJSON",104,0)
+ I ERR="",'BLD S ERR="No builds in the file"
+"RTN","ZZKJSON",105,0)
+ S CNT=0 I ERR="" F I=1:1:BLD I ONLY=""!(ONLY=@T@(I)) S X=$$OUT($NA(@T@(I)),DIR) S:X<0 ERR=$P(X,U,2,9) Q:X<0  S CNT=CNT+X
+"RTN","ZZKJSON",106,0)
+ I ERR="",'CNT S ERR="No build named "_ONLY_" in the file"
+"RTN","ZZKJSON",107,0)
+ K ^TMP("ZZKJ",$J)
+"RTN","ZZKJSON",108,0)
+ Q $S(ERR]"":"-1^"_ERR,1:CNT)
+"RTN","ZZKJSON",109,0)
+ ;
+"RTN","ZZKJSON",110,0)
+LIT(X) ;1 if X is only literal subscripts and the closing parenthesis, so that it is safe to use
+"RTN","ZZKJSON",111,0)
+ N I,R S R=""
+"RTN","ZZKJSON",112,0)
+ F I=1:2:$L(X,"""") S R=R_$P(X,"""",I)
+"RTN","ZZKJSON",113,0)
+ Q $L(X,"""")#2&($E(X,$L(X))=")")&($L(R,")")=2)&($TR(R,"0123456789.,-)")="")
+"RTN","ZZKJSON",114,0)
+ ;
+"RTN","ZZKJSON",115,0)
+RD(X) ;one line from the open file; END=1 when there are no more
+"RTN","ZZKJSON",116,0)
+ R X:10 I '$T S END=1
+"RTN","ZZKJSON",117,0)
+ I $$STATUS^%ZISH S END=1
+"RTN","ZZKJSON",118,0)
+ I $E(X,$L(X))=$C(13) S X=$E(X,1,$L(X)-1)
+"RTN","ZZKJSON",119,0)
+ Q
+"RTN","ZZKJSON",120,0)
+ ;
+"RTN","ZZKJSON",121,0)
+TG(GR,DIR) ;export the transport global at closed root GR
+"RTN","ZZKJSON",122,0)
+ N X
+"RTN","ZZKJSON",123,0)
+ K ^TMP("ZZKJ",$J) S X=$$OUT(GR,DIR) K ^TMP("ZZKJ",$J)
+"RTN","ZZKJSON",124,0)
+ Q X
+"RTN","ZZKJSON",125,0)
+ ;
+"RTN","ZZKJSON",126,0)
+OUT(GR,DIR) ;write the files of one transport global
+"RTN","ZZKJSON",127,0)
+ N BN,BNUM,CNT,ERR,I,TMP,Z
+"RTN","ZZKJSON",128,0)
+ S TMP=$NA(^TMP("ZZKJ",$J,"OUT")) K @TMP
+"RTN","ZZKJSON",129,0)
+ I '$$ISDIR(DIR) Q "-1^No such directory: "_DIR
+"RTN","ZZKJSON",130,0)
+ S BN=$O(@GR@("BLD",0)) I 'BN Q "-1^No build in the transport global"
+"RTN","ZZKJSON",131,0)
+ S (CNT,ERR)=0,BNUM="Build "_+$G(@GR@("BLD",BN,6.3))
+"RTN","ZZKJSON",132,0)
+ D RTN^ZZKJSON3,KRN^ZZKJSON3 D:'ERR FILES^ZZKJSON2 D:'ERR LIST^ZZKJSON3
+"RTN","ZZKJSON",133,0)
+ K @TMP
+"RTN","ZZKJSON",134,0)
+ Q $S(ERR:"-1^"_$P(ERR,U,2),1:CNT)
+"RTN","ZZKJSON",135,0)
+ ;
+"RTN","ZZKJSON",136,0)
+ISDIR(D) ;0 if %ZISH rejects the directory. Its own OPEN can miss that on GT.M and write elsewhere
+"RTN","ZZKJSON",137,0)
+ N $ESTACK,$ETRAP,X
+"RTN","ZZKJSON",138,0)
+ S $ETRAP="Q:$ESTACK&$QUIT 0 Q:$ESTACK  S $ECODE="""" Q 0"
+"RTN","ZZKJSON",139,0)
+ S X=$$DEFDIR^%ZISH(D)
+"RTN","ZZKJSON",140,0)
+ Q X]""
+"RTN","ZZKJSON1")
+0^2^B37134158
+"RTN","ZZKJSON1",1,0)
+ZZKJSON1 ;KIDS ASSEMBLER - JSON writer and file entries ;12/22/2026
+"RTN","ZZKJSON1",2,0)
+ ;;1.0;KIDS ASSEMBLER;;Dec 22, 2026;Build 1
+"RTN","ZZKJSON1",3,0)
+ Q
+"RTN","ZZKJSON1",4,0)
+ ;=== writer. LV=level, LV(n)=items written at that level
+"RTN","ZZKJSON1",5,0)
+OPEN(FN) ;start an output file
+"RTN","ZZKJSON1",6,0)
+ N POP
+"RTN","ZZKJSON1",7,0)
+ I $D(^TMP("ZZKJ",$J,"ALL",FN)) S ERR="1^"_FN_" is in more than one build. Export those builds separately" Q 0
+"RTN","ZZKJSON1",8,0)
+ S ^TMP("ZZKJ",$J,"ALL",FN)=""
+"RTN","ZZKJSON1",9,0)
+ D OPEN^%ZISH("ZZKJW",DIR,FN,"W") I $G(POP) S ERR="1^Cannot write to "_DIR_FN Q 0
+"RTN","ZZKJSON1",10,0)
+ S CNT=CNT+1,LV=0 U IO
+"RTN","ZZKJSON1",11,0)
+ Q 1
+"RTN","ZZKJSON1",12,0)
+CLOSE D CLOSE^%ZISH("ZZKJW")
+"RTN","ZZKJSON1",13,0)
+ Q
+"RTN","ZZKJSON1",14,0)
+FNAME(TYPE,NAME) ;a safe file name, never used twice
+"RTN","ZZKJSON1",15,0)
+ N I,F,X
+"RTN","ZZKJSON1",16,0)
+ S X=TYPE_"-"_NAME F I=1:1:$L(X) I $E(X,I)'?1(1AN,1"-",1".") S $E(X,I)="_"
+"RTN","ZZKJSON1",17,0)
+ S F=X F I=2:1 Q:'$D(@TMP@("FN",F))  S F=X_"-"_I
+"RTN","ZZKJSON1",18,0)
+ S @TMP@("FN",F)=""
+"RTN","ZZKJSON1",19,0)
+ Q F_".json"
+"RTN","ZZKJSON1",20,0)
+PRE(K) ;comma, new line, indent and key
+"RTN","ZZKJSON1",21,0)
+ I LV W:LV(LV) "," S LV(LV)=LV(LV)+1 W !,$J("",LV*2) W:K]"" $$Q(K),": "
+"RTN","ZZKJSON1",22,0)
+ Q
+"RTN","ZZKJSON1",23,0)
+OB(K) D PRE(K) W "{" S LV=LV+1,LV(LV)=0
+"RTN","ZZKJSON1",24,0)
+ Q
+"RTN","ZZKJSON1",25,0)
+CB S LV=LV-1 W:LV(LV+1) !,$J("",LV*2) W "}" W:'LV !
+"RTN","ZZKJSON1",26,0)
+ Q
+"RTN","ZZKJSON1",27,0)
+OA(K) D PRE(K) W "[" S LV=LV+1,LV(LV)=0
+"RTN","ZZKJSON1",28,0)
+ Q
+"RTN","ZZKJSON1",29,0)
+CA S LV=LV-1 W:LV(LV+1) !,$J("",LV*2) W "]"
+"RTN","ZZKJSON1",30,0)
+ Q
+"RTN","ZZKJSON1",31,0)
+V(K,X) D PRE(K) W $$Q(X)
+"RTN","ZZKJSON1",32,0)
+ Q
+"RTN","ZZKJSON1",33,0)
+N(K,X) ;number, true or null
+"RTN","ZZKJSON1",34,0)
+ D PRE(K) W X
+"RTN","ZZKJSON1",35,0)
+ Q
+"RTN","ZZKJSON1",36,0)
+Q(X) ;quoted JSON string
+"RTN","ZZKJSON1",37,0)
+ N C,I,Y
+"RTN","ZZKJSON1",38,0)
+ I X'["""",X'["\",$$PLAIN(X) Q """"_X_""""
+"RTN","ZZKJSON1",39,0)
+ S Y="" F I=1:1:$L(X) S C=$E(X,I),Y=Y_$S(C="""":"\""",C="\":"\\",$A(C)>31&($A(C)<127):C,1:$$ESC($A(C)))
+"RTN","ZZKJSON1",40,0)
+ Q """"_Y_""""
+"RTN","ZZKJSON1",41,0)
+PLAIN(X) ;1 if only printable ASCII
+"RTN","ZZKJSON1",42,0)
+ N I,R S R=1 F I=1:1:$L(X) I $A(X,I)<32!($A(X,I)>126) S R=0 Q
+"RTN","ZZKJSON1",43,0)
+ Q R
+"RTN","ZZKJSON1",44,0)
+ESC(A) ;\u escape
+"RTN","ZZKJSON1",45,0)
+ N H,I,R S H="0123456789abcdef",R="" F I=1:1:4 S R=$E(H,A#16+1)_R,A=A\16
+"RTN","ZZKJSON1",46,0)
+ Q "\u"_R
+"RTN","ZZKJSON1",47,0)
+SB(K) ;subscript as it is written in a global reference
+"RTN","ZZKJSON1",48,0)
+ N X S X=$NA(X(K)) Q $E(X,3,$L(X)-1)
+"RTN","ZZKJSON1",49,0)
+ ;=== bookkeeping kept for the "internal" section
+"RTN","ZZKJSON1",50,0)
+ADD(S,K,X) ;S=P pieces, H headers, N nodes
+"RTN","ZZKJSON1",51,0)
+ N I S I=$G(@TMP@("I",S))+1,@TMP@("I",S)=I,@TMP@("I",S,I)=K,@TMP@("I",S,I,1)=X
+"RTN","ZZKJSON1",52,0)
+ Q
+"RTN","ZZKJSON1",53,0)
+RAW(R,K,KEY) ;keep node K of root R, and all below it, as is
+"RTN","ZZKJSON1",54,0)
+ N L,N,Q,X
+"RTN","ZZKJSON1",55,0)
+ S N=$NA(@R@(K)),L=$QL(N) D:$D(@N)#2 ADD("N","("_KEY_")",@N)
+"RTN","ZZKJSON1",56,0)
+ S Q=N F  S Q=$Q(@Q) Q:Q=""  Q:$NA(@Q,L)'=N  D
+"RTN","ZZKJSON1",57,0)
+ . N I S X=KEY F I=L+1:1:$QL(Q) S X=X_","_$$SB($QS(Q,I))
+"RTN","ZZKJSON1",58,0)
+ . D ADD("N","("_X_")",@Q)
+"RTN","ZZKJSON1",59,0)
+ Q
+"RTN","ZZKJSON1",60,0)
+INTERN ;write the bookkeeping. Top level headers go first, as in the assembler
+"RTN","ZZKJSON1",61,0)
+ N I,K,R,S,T,X
+"RTN","ZZKJSON1",62,0)
+ S R=$NA(@TMP@("I")) Q:'$D(@R)  D OB("internal")
+"RTN","ZZKJSON1",63,0)
+ F S="P^pieces","H^headers","N^nodes" S T=$E(S) I $D(@R@(T)) D OB($P(S,U,2)) D  D CB
+"RTN","ZZKJSON1",64,0)
+ . K X I T="H" S I=0 F  S I=$O(@R@(T,I)) Q:'I  S K=@R@(T,I) S:K?1.N X(K)=@R@(T,I,1)
+"RTN","ZZKJSON1",65,0)
+ . S K="" F  S K=$O(X(K)) Q:K=""  D N(K,X(K))
+"RTN","ZZKJSON1",66,0)
+ . S I=0 F  S I=$O(@R@(T,I)) Q:'I  S K=@R@(T,I),X=@R@(T,I,1) D
+"RTN","ZZKJSON1",67,0)
+ . . I T="H" D:K'?1.N N(K,X) Q
+"RTN","ZZKJSON1",68,0)
+ . . I X=$C(0) D N(K,"null") Q
+"RTN","ZZKJSON1",69,0)
+ . . D V(K,X)
+"RTN","ZZKJSON1",70,0)
+ D CB K @R
+"RTN","ZZKJSON1",71,0)
+ Q
+"RTN","ZZKJSON1",72,0)
+HDR(KEY,CT,R) ;note the header of a list: entry count and node 0
+"RTN","ZZKJSON1",73,0)
+ D ADD("H",KEY,"["_CT_","_$S($D(@R@(0))#2:$$Q(@R@(0)),1:"null")_"]")
+"RTN","ZZKJSON1",74,0)
+ Q
+"RTN","ZZKJSON1",75,0)
+ ;=== entry of a VistA file
+"RTN","ZZKJSON1",76,0)
+ENT(R,FILE,TYPE,NAME) ;R=closed root of the entry
+"RTN","ZZKJSON1",77,0)
+ N K
+"RTN","ZZKJSON1",78,0)
+ D LAY(FILE),OB(""),V("type",TYPE),V("name",NAME)
+"RTN","ZZKJSON1",79,0)
+ I '($D(@R@(0))#2),$D(@TMP@("L",FILE,0,"P",1)) D
+"RTN","ZZKJSON1",80,0)
+ . S K=-1 F  S K=$O(@R@(K)) Q:K=""  D RAW(R,K,$$SB(K))
+"RTN","ZZKJSON1",81,0)
+ E  D OB("fields"),WALK(FILE,R,"",1),CB I FILE=19,'$D(@R@("U")) D ADD("N","(""U"")",$C(0))
+"RTN","ZZKJSON1",82,0)
+ D INTERN,CB
+"RTN","ZZKJSON1",83,0)
+ Q
+"RTN","ZZKJSON1",84,0)
+WALK(F,R,P,TOP) ;F=file or subfile, P=path so far
+"RTN","ZZKJSON1",85,0)
+ N K,KEY,KIND,ONE
+"RTN","ZZKJSON1",86,0)
+ S K="" F  S K=$O(@R@(K)) Q:K=""  I 'TOP!(K'=-1) D
+"RTN","ZZKJSON1",87,0)
+ . S KEY=P_$$SB(K),ONE=$D(@R@(K))=1,KIND=$G(@TMP@("L",F,K))
+"RTN","ZZKJSON1",88,0)
+ . I ONE,K="^",$$NAMED(F),$P($G(@R@(0)),U)]"" Q
+"RTN","ZZKJSON1",89,0)
+ . I ONE,K="U",TOP,F=19,$D(@R@(0))#2,@R@(K)]"",@R@(K)=$$UP($P(@R@(0),U,2)) Q
+"RTN","ZZKJSON1",90,0)
+ . I ONE,KIND="E" D V(@TMP@("L",F,K,"N"),@R@(K)) Q
+"RTN","ZZKJSON1",91,0)
+ . I ONE,KIND="P",@R@(K)]"",$$PCS(F,R,K,KEY,TOP) Q
+"RTN","ZZKJSON1",92,0)
+ . I KIND="W",$$LINES(R,K,KEY,@TMP@("L",F,K,"N")) Q
+"RTN","ZZKJSON1",93,0)
+ . I KIND="M",$D(@R@(K))=10,$$ISLIST($NA(@R@(K))) D LIST Q
+"RTN","ZZKJSON1",94,0)
+ . D RAW(R,K,KEY)
+"RTN","ZZKJSON1",95,0)
+ Q
+"RTN","ZZKJSON1",96,0)
+ISLIST(L) ;0 if data sits straight on the node of an entry, which FileMan never does
+"RTN","ZZKJSON1",97,0)
+ N I,OK S I=0,OK=1 F  S I=$O(@L@(I)) Q:I=""  I I=+I,$D(@L@(I))#2 S OK=0 Q
+"RTN","ZZKJSON1",98,0)
+ Q OK
+"RTN","ZZKJSON1",99,0)
+LIST ;a multiple; variables come from WALK
+"RTN","ZZKJSON1",100,0)
+ N CT,ID,IX,L,LAST,S,X
+"RTN","ZZKJSON1",101,0)
+ S S=@TMP@("L",F,K,"S"),L=$NA(@R@(K)),(CT,IX,LAST)=0 D LAY(S),OA(@TMP@("L",F,K,"N"))
+"RTN","ZZKJSON1",102,0)
+ S ID="" F  S ID=$O(@L@(ID)) Q:ID=""  D
+"RTN","ZZKJSON1",103,0)
+ . I ID=0,$D(@L@(0))=1 Q
+"RTN","ZZKJSON1",104,0)
+ . S:'(ID=+ID) IX=1 I '(ID=+ID)!($D(@L@(ID))#2) D RAW(L,ID,KEY_","_$$SB(ID)) Q
+"RTN","ZZKJSON1",105,0)
+ . S CT=CT+1 S:ID>LAST LAST=ID
+"RTN","ZZKJSON1",106,0)
+ . D OB("") D:ID'<1 N("#",ID) D:ID<1 V("#",ID) D WALK(S,$NA(@L@(ID)),KEY_","_ID_",",0),CB
+"RTN","ZZKJSON1",107,0)
+ D CA
+"RTN","ZZKJSON1",108,0)
+ S X="^"_@TMP@("L",F,K,"H")_"^"_$S(LAST:LAST,1:"")_"^"_$S(CT:CT,1:"")
+"RTN","ZZKJSON1",109,0)
+ I IX!('($D(@L@(0))#2))!($G(@L@(0))'=X) D HDR(KEY,CT,L)
+"RTN","ZZKJSON1",110,0)
+ Q
+"RTN","ZZKJSON1",111,0)
+LINES(R,K,KEY,NAME) ;word processing as a list of lines. 0 if it is not plain 1..n
+"RTN","ZZKJSON1",112,0)
+ N I,L,N,OK,X
+"RTN","ZZKJSON1",113,0)
+ S L=$NA(@R@(K)) Q:$D(@L)'=10 0  I $D(@L@(0))>1 Q 0
+"RTN","ZZKJSON1",114,0)
+ S OK=1,(I,N)=0 F  S I=$O(@L@(I)) Q:I=""  S N=N+1 I I'=N!($D(@L@(I))'=10)!($D(@L@(I,0))'=1)!($O(@L@(I,""))'=0)!($O(@L@(I,0))]"") S OK=0 Q
+"RTN","ZZKJSON1",115,0)
+ Q:'OK 0
+"RTN","ZZKJSON1",116,0)
+ D OA(NAME) F I=1:1:N D V("",@L@(I,0))
+"RTN","ZZKJSON1",117,0)
+ D CA S X="^^"_N_"^"_N I '($D(@L@(0))#2)!($G(@L@(0))'=X) D HDR(KEY,N,L)
+"RTN","ZZKJSON1",118,0)
+ Q 1
+"RTN","ZZKJSON1",119,0)
+PCS(F,R,K,KEY,TOP) ;a node of ^ pieces. 0 if it must stay raw
+"RTN","ZZKJSON1",120,0)
+ N H,I,L,N,NM,OK,PT,S,SH,V,X
+"RTN","ZZKJSON1",121,0)
+ S V=@R@(K),L=$NA(@TMP@("L",F,K,"P")),N=$L(V,U),PT=K=0&$$NAMED(F),(SH,H)=0,OK=1
+"RTN","ZZKJSON1",122,0)
+ I PT,$P(V,U)=""!'($D(@R@("^"))#2) Q 0
+"RTN","ZZKJSON1",123,0)
+ I TOP,K=0,$P(V,U)="",$D(@L@(1)) Q 0
+"RTN","ZZKJSON1",124,0)
+ F I=1:1:N S X=$P(V,U,I) I X]"",'(PT&(I=1)) D
+"RTN","ZZKJSON1",125,0)
+ . S NM=$G(@L@(I)) I NM="" S H=H+1 Q
+"RTN","ZZKJSON1",126,0)
+ . I $D(@L@(I,"M",X)),'$D(@L@(I,"C",X)) S OK=0 Q
+"RTN","ZZKJSON1",127,0)
+ . I TOP,I=1,K=0,X=NAME S SH=1 Q
+"RTN","ZZKJSON1",128,0)
+ . I $$HIDE(NM,X) Q
+"RTN","ZZKJSON1",129,0)
+ . S SH=1
+"RTN","ZZKJSON1",130,0)
+ I 'OK!'(SH!PT) Q 0
+"RTN","ZZKJSON1",131,0)
+ F I=1:1:N S X=$P(V,U,I) I X]"" D
+"RTN","ZZKJSON1",132,0)
+ . S NM=$G(@L@(I)) I PT,I=1 D V(NM,@R@("^")),ADD("P",KEY_";1",X) Q
+"RTN","ZZKJSON1",133,0)
+ . I NM]"",TOP,I=1,K=0,X=NAME Q
+"RTN","ZZKJSON1",134,0)
+ . I NM]"",'$$HIDE(NM,X) D V(NM,$$SPELL(L,I,X)) Q
+"RTN","ZZKJSON1",135,0)
+ . D ADD("P",KEY_";"_I,X)
+"RTN","ZZKJSON1",136,0)
+ I $P(V,U,N)="" D ADD("P",KEY_";*",N)
+"RTN","ZZKJSON1",137,0)
+ Q 1
+"RTN","ZZKJSON1",138,0)
+SPELL(L,I,X) ;meaning of a code, when it can be turned back
+"RTN","ZZKJSON1",139,0)
+ N M S M=$G(@L@(I,"C",X)) Q:M="" X
+"RTN","ZZKJSON1",140,0)
+ I $D(@L@(I,"C",M))!(@L@(I,"M",M)>1) Q X
+"RTN","ZZKJSON1",141,0)
+ Q M
+"RTN","ZZKJSON1",142,0)
+NAMED(F) ;files whose items are sent by name on a "^" node
+"RTN","ZZKJSON1",143,0)
+ Q F=19.01!(F=101.01)!(F=101.0775)
+"RTN","ZZKJSON1",144,0)
+HIDE(N,X) ;fields nobody needs to read
+"RTN","ZZKJSON1",145,0)
+ I N="CREATOR"!(N["TIMESTAMP")!(N["LAST EDIT") Q 1
+"RTN","ZZKJSON1",146,0)
+ I N["DATE" S N=$P(N,"DATE",2,99) I N["EDIT"!(N["CREAT")!(N["MODIF") Q 1
+"RTN","ZZKJSON1",147,0)
+ Q N="PACKAGE"&(X?1.N)
+"RTN","ZZKJSON1",148,0)
+UP(X) ;upper case, 30 characters
+"RTN","ZZKJSON1",149,0)
+ Q $E($TR(X,"abcdefghijklmnopqrstuvwxyz","ABCDEFGHIJKLMNOPQRSTUVWXYZ"),1,30)
+"RTN","ZZKJSON1",150,0)
+LAY(F) ;where each field of file F is stored, read from this system's data dictionary
+"RTN","ZZKJSON1",151,0)
+ N C,D,I,L,N,P,S,T,X,Z
+"RTN","ZZKJSON1",152,0)
+ S L=$NA(@TMP@("L",F)) Q:$D(@L)  S @L="",D=0
+"RTN","ZZKJSON1",153,0)
+ F  S D=$O(^DD(F,D)) Q:'D  S Z=$G(^DD(F,D,0)),X=$P(Z,U,4) D:X[";"
+"RTN","ZZKJSON1",154,0)
+ . S N=$P(X,";"),P=$P(X,";",2),T=$P(Z,U,2) Q:$TR(P," ")=""!(N="")
+"RTN","ZZKJSON1",155,0)
+ . I P=0 D  Q
+"RTN","ZZKJSON1",156,0)
+ . . S S=+T Q:'S!'$D(^DD(S))  K @L@(N)
+"RTN","ZZKJSON1",157,0)
+ . . S @L@(N)=$S($P($G(^DD(S,.01,0)),U,2)["W":"W",1:"M"),@L@(N,"N")=$P(Z,U),@L@(N,"S")=S,@L@(N,"H")=T
+"RTN","ZZKJSON1",158,0)
+ . I $E(P)="E" K @L@(N) S @L@(N)="E",@L@(N,"N")=$P(Z,U) Q
+"RTN","ZZKJSON1",159,0)
+ . I $D(@L@(N)),@L@(N)'="P" Q
+"RTN","ZZKJSON1",160,0)
+ . S @L@(N)="P" K @L@(N,"P",P) S @L@(N,"P",P)=$P(Z,U)
+"RTN","ZZKJSON1",161,0)
+ . I T["S",$P(Z,U,3)[":" F I=1:1:$L($P(Z,U,3),";") S C=$P($P(Z,U,3),";",I) D:C[":"
+"RTN","ZZKJSON1",162,0)
+ . . S X=$P(C,":",2,99),C=$P(C,":") Q:C=""  S @L@(N,"P",P,"C",C)=X S:X]"" @L@(N,"P",P,"M",X)=$G(@L@(N,"P",P,"M",X))+1
+"RTN","ZZKJSON1",163,0)
+ Q
+"RTN","ZZKJSON2")
+0^3^B24363715
+"RTN","ZZKJSON2",1,0)
+ZZKJSON2 ;KIDS ASSEMBLER - FileMan file definitions ;12/22/2026
+"RTN","ZZKJSON2",2,0)
+ ;;1.0;KIDS ASSEMBLER;;Dec 22, 2026;Build 1
+"RTN","ZZKJSON2",3,0)
+ Q
+"RTN","ZZKJSON2",4,0)
+FILES ;every file in the transport global, and any listed in the build without content
+"RTN","ZZKJSON2",5,0)
+ N F,L,NAME,OWN,S,T
+"RTN","ZZKJSON2",6,0)
+ S F=0 F  S F=$O(@GR@("FIA",F)) Q:'F  S L(F)=1,OWN(F)=F
+"RTN","ZZKJSON2",7,0)
+ S F=0 F  S F=$O(L(F)) Q:'F  S S=0 F  S S=$O(@GR@("FIA",F,S)) Q:'S  S:'$D(OWN(S)) OWN(S)=F
+"RTN","ZZKJSON2",8,0)
+ S F=0 F  S F=$O(@GR@("UP",F)) Q:'F  S S=0 F  S S=$O(@GR@("UP",F,S)) Q:'S  S:'$D(OWN(S))&$D(OWN(F)) OWN(S)=OWN(F)
+"RTN","ZZKJSON2",9,0)
+ S F=0 F  S F=$O(@GR@("BLD",BN,4,F)) Q:'F  S:'$D(L(F)) L(F)=0
+"RTN","ZZKJSON2",10,0)
+ S F=0 F  S F=$O(@GR@("BLD",BN,4,"APDD",F)) Q:'F  S:'$D(L(F)) L(F)=0
+"RTN","ZZKJSON2",11,0)
+ S F=0 F  S F=$O(L(F)) Q:'F!ERR  D
+"RTN","ZZKJSON2",12,0)
+ . S NAME=$G(@GR@("FIA",F)),NAME=F_$S(NAME]"":" "_NAME,1:"")
+"RTN","ZZKJSON2",13,0)
+ . S T=$$COMP^ZZKJSON3("FILE",NAME),@T@("number")=F S:'L(F) @T@("listedOnly")="true"
+"RTN","ZZKJSON2",14,0)
+ . Q:'$$OPEN^ZZKJSON1($$FNAME^ZZKJSON1("FILE",NAME))
+"RTN","ZZKJSON2",15,0)
+ . D ONE,CLOSE^ZZKJSON1
+"RTN","ZZKJSON2",16,0)
+ Q
+"RTN","ZZKJSON2",17,0)
+ONE ;one file; variables come from FILES
+"RTN","ZZKJSON2",18,0)
+ N I,K,R,SUBS,X
+"RTN","ZZKJSON2",19,0)
+ S R=$NA(@GR@("^DD",F)),SUBS=0
+"RTN","ZZKJSON2",20,0)
+ D OB^ZZKJSON1(""),V^ZZKJSON1("type","FILE"),V^ZZKJSON1("name",NAME)
+"RTN","ZZKJSON2",21,0)
+ D OA^ZZKJSON1("fields"),FLDS(F),CA^ZZKJSON1
+"RTN","ZZKJSON2",22,0)
+ S K=0 F  S K=$O(@R@(K)) Q:'K  I K'=F,$O(@R@(K,0)) D
+"RTN","ZZKJSON2",23,0)
+ . I 'SUBS S SUBS=1 D OB^ZZKJSON1("subfiles")
+"RTN","ZZKJSON2",24,0)
+ . D OA^ZZKJSON1(K),FLDS(K),CA^ZZKJSON1
+"RTN","ZZKJSON2",25,0)
+ D:SUBS CB^ZZKJSON1
+"RTN","ZZKJSON2",26,0)
+ ; everything that is not a field stays raw, in the order KIDS sends it
+"RTN","ZZKJSON2",27,0)
+ I $D(@GR@("BLD",BN,4,F)) D RAW^ZZKJSON1($NA(@GR@("BLD",BN,4)),F,"""BLD"",4,"_F)
+"RTN","ZZKJSON2",28,0)
+ I $D(@GR@("BLD",BN,4,"APDD",F)) D RAW^ZZKJSON1($NA(@GR@("BLD",BN,4,"APDD")),F,"""BLD"",4,""APDD"","_F)
+"RTN","ZZKJSON2",29,0)
+ F I=1:1 S X=$P("DATA;FIA;FRV1;FRV1K;FRVL;IX;KEY;KEYPTR;PGL;SEC;UP;^DD;^DIC",";",I) Q:X=""  D SEC(X) D:X="^DD" REST
+"RTN","ZZKJSON2",30,0)
+ D INTERN^ZZKJSON1,CB^ZZKJSON1
+"RTN","ZZKJSON2",31,0)
+ Q
+"RTN","ZZKJSON2",32,0)
+FLDS(K) ;the fields of one file or subfile
+"RTN","ZZKJSON2",33,0)
+ N D S D=0 F  S D=$O(@R@(K,D)) Q:'D  D FLD(K,D)
+"RTN","ZZKJSON2",34,0)
+ Q
+"RTN","ZZKJSON2",35,0)
+REST ;the nodes of the dictionary that do not belong to a field
+"RTN","ZZKJSON2",36,0)
+ N D,K
+"RTN","ZZKJSON2",37,0)
+ I $D(@R)#2 D ADD^ZZKJSON1("N","(""^DD"","_F_")",@R)
+"RTN","ZZKJSON2",38,0)
+ S K="" F  S K=$O(@R@(K)) Q:K=""  D
+"RTN","ZZKJSON2",39,0)
+ . I $D(@R@(K))#2 D ADD^ZZKJSON1("N","("_$$KEY(K)_")",@R@(K))
+"RTN","ZZKJSON2",40,0)
+ . S D="" F  S D=$O(@R@(K,D)) Q:D=""  I '(D>0&(D=+D)) D RAW^ZZKJSON1($NA(@R@(K)),D,$$KEY(K)_","_$$SB^ZZKJSON1(D))
+"RTN","ZZKJSON2",41,0)
+ Q
+"RTN","ZZKJSON2",42,0)
+KEY(K) Q """^DD"","_F_","_$$SB^ZZKJSON1(K)
+"RTN","ZZKJSON2",43,0)
+SEC(X) ;a section of the transport global, as far as it belongs to this file
+"RTN","ZZKJSON2",44,0)
+ N K,S
+"RTN","ZZKJSON2",45,0)
+ I X="SEC" S S="" F  S S=$O(@GR@(X,S)) Q:S=""  S K=0 F  S K=$O(@GR@(X,S,K)) Q:'K  I $G(OWN(K))=F D
+"RTN","ZZKJSON2",46,0)
+ . D RAW^ZZKJSON1($NA(@GR@(X,S)),K,"""SEC"","_$$SB^ZZKJSON1(S)_","_K)
+"RTN","ZZKJSON2",47,0)
+ Q:X="SEC"
+"RTN","ZZKJSON2",48,0)
+ S K=0 F  S K=$O(@GR@(X,K)) Q:'K  I $G(OWN(K))=F,'(X="^DD"&(K=F)) D RAW^ZZKJSON1($NA(@GR@(X)),K,""""_X_""","_K)
+"RTN","ZZKJSON2",49,0)
+ Q
+"RTN","ZZKJSON2",50,0)
+KEY(K) Q """^DD"","_F_","_$$SB^ZZKJSON1(K)
+"RTN","ZZKJSON2",51,0)
+FLD(S,D) ;one field of file or subfile S
+"RTN","ZZKJSON2",52,0)
+ N FR,K,KY,NM,ONE
+"RTN","ZZKJSON2",53,0)
+ S FR=$NA(@R@(S,D))
+"RTN","ZZKJSON2",54,0)
+ D OB^ZZKJSON1(""),V^ZZKJSON1("number",D)
+"RTN","ZZKJSON2",55,0)
+ I $D(@FR)#2 D ADD^ZZKJSON1("N","("_$$KEY(S)_","_D_")",@FR)
+"RTN","ZZKJSON2",56,0)
+ S K="" F  S K=$O(@FR@(K)) Q:K=""  D
+"RTN","ZZKJSON2",57,0)
+ . S KY=$$KEY(S)_","_D_","_$$SB^ZZKJSON1(K),ONE=$D(@FR@(K))=1
+"RTN","ZZKJSON2",58,0)
+ . I ONE,K=0,$L(@FR@(0),U)>4 D ZERO(@FR@(0)) Q
+"RTN","ZZKJSON2",59,0)
+ . I ONE S NM=$P($P(";3:help;4:executableHelp;12:screenNote;12.1:screen;2:outputTransform;9:writeAccess;9.1:computeText;",";"_K_":",2),";") I NM]"" D V^ZZKJSON1(NM,@FR@(K)) Q
+"RTN","ZZKJSON2",60,0)
+ . I K=21!(K=23),$$LINES^ZZKJSON1(FR,K,KY,$S(K=21:"description",1:"technicalDescription")) Q
+"RTN","ZZKJSON2",61,0)
+ . I K=1,$D(@FR@(1))=10 D XREF Q
+"RTN","ZZKJSON2",62,0)
+ . D RAW^ZZKJSON1(FR,K,KY)
+"RTN","ZZKJSON2",63,0)
+ D CB^ZZKJSON1
+"RTN","ZZKJSON2",64,0)
+ Q
+"RTN","ZZKJSON2",65,0)
+ZERO(Z) ;name^type^detail^location^code
+"RTN","ZZKJSON2",66,0)
+ N B,C,I,T,X
+"RTN","ZZKJSON2",67,0)
+ S T=$P(Z,U,2),X=$P(Z,U,3) D V^ZZKJSON1("name",$P(Z,U))
+"RTN","ZZKJSON2",68,0)
+ S B=$S($E(T)="R":$E(T,2,99),1:T)
+"RTN","ZZKJSON2",69,0)
+ S C=$S(B="S":"set of codes",B="D":"date",B="F":"free text",B="N":"number",B="K":"M code",B="V":"variable pointer",B="W":"word processing",1:"")
+"RTN","ZZKJSON2",70,0)
+ I C]"" D V^ZZKJSON1("type",C) D:B'=T N^ZZKJSON1("required","true")
+"RTN","ZZKJSON2",71,0)
+ E  D
+"RTN","ZZKJSON2",72,0)
+ . S C=$S($E(B)?1N:"multiple",B["C":"computed",B["S":"set of codes",B["D":"date",B["V":"variable pointer",B["P":"pointer",B["K":"M code",B["W":"word processing",B["N":"number",B["F":"free text",1:"field")
+"RTN","ZZKJSON2",73,0)
+ . D V^ZZKJSON1("type",C_" ("_T_")")
+"RTN","ZZKJSON2",74,0)
+ I T["S",$$SET(X) D OA^ZZKJSON1("choices") D  D CA^ZZKJSON1
+"RTN","ZZKJSON2",75,0)
+ . F I=1:1:$L(X,";")-1 D V^ZZKJSON1("",$P(X,";",I))
+"RTN","ZZKJSON2",76,0)
+ E  I X]"" D V^ZZKJSON1($S(T["P":"pointsTo",1:"detail"),X)
+"RTN","ZZKJSON2",77,0)
+ I $P(Z,U,4)]"" D V^ZZKJSON1("location",$P(Z,U,4))
+"RTN","ZZKJSON2",78,0)
+ I $P(Z,U,5,999)]"" D V^ZZKJSON1($S(T["C":"compute",1:"inputTransform"),$P(Z,U,5,999))
+"RTN","ZZKJSON2",79,0)
+ Q
+"RTN","ZZKJSON2",80,0)
+SET(X) ;1 if X is code:meaning;code:meaning;
+"RTN","ZZKJSON2",81,0)
+ N I,OK S OK=X]""&($E(X,$L(X))=";")
+"RTN","ZZKJSON2",82,0)
+ F I=1:1:$L(X,";")-1 S:$P($P(X,";",I),":")=""!($P(X,";",I)'[":") OK=0
+"RTN","ZZKJSON2",83,0)
+ Q OK
+"RTN","ZZKJSON2",84,0)
+XREF ;cross-references; variables come from FLD
+"RTN","ZZKJSON2",85,0)
+ N CT,ID,J,L
+"RTN","ZZKJSON2",86,0)
+ S L=$NA(@FR@(1)),CT=0 D OA^ZZKJSON1("crossReferences")
+"RTN","ZZKJSON2",87,0)
+ S ID="" F  S ID=$O(@L@(ID)) Q:ID=""  D
+"RTN","ZZKJSON2",88,0)
+ . I ID=0,$D(@L@(0))=1 Q
+"RTN","ZZKJSON2",89,0)
+ . I '(ID=+ID)!($D(@L@(ID))#2) D RAW^ZZKJSON1(L,ID,KY_","_$$SB^ZZKJSON1(ID)) Q
+"RTN","ZZKJSON2",90,0)
+ . S CT=CT+1 D OB^ZZKJSON1(""),N^ZZKJSON1("#",$S(ID<1:"0",1:"")_ID)
+"RTN","ZZKJSON2",91,0)
+ . S J="" F  S J=$O(@L@(ID,J)) Q:J=""  D
+"RTN","ZZKJSON2",92,0)
+ . . I $D(@L@(ID,J))=1,J?1N,J<3 D V^ZZKJSON1($P("index^set^kill",U,J+1),@L@(ID,J)) Q
+"RTN","ZZKJSON2",93,0)
+ . . D RAW^ZZKJSON1($NA(@L@(ID)),J,KY_","_ID_","_$$SB^ZZKJSON1(J))
+"RTN","ZZKJSON2",94,0)
+ . D CB^ZZKJSON1
+"RTN","ZZKJSON2",95,0)
+ D CA^ZZKJSON1,HDR^ZZKJSON1(KY,CT,L)
+"RTN","ZZKJSON2",96,0)
+ Q
+"RTN","ZZKJSON3")
+0^4^B58006699
+"RTN","ZZKJSON3",1,0)
+ZZKJSON3 ;KIDS ASSEMBLER - Routines, Kernel files and the build list ;12/22/2026
+"RTN","ZZKJSON3",2,0)
+ ;;1.0;KIDS ASSEMBLER;;Dec 22, 2026;Build 1
+"RTN","ZZKJSON3",3,0)
+ Q
+"RTN","ZZKJSON3",4,0)
+COMP(TYPE,NAME) ;add a line to the build list, return where its details go
+"RTN","ZZKJSON3",5,0)
+ N I S I=$G(@TMP@("C"))+1,@TMP@("C")=I,@TMP@("C",I)=TYPE,@TMP@("C",I,1)=NAME,@TMP@("CB",TYPE,$E(NAME,1,200))=I
+"RTN","ZZKJSON3",6,0)
+ Q $NA(@TMP@("C",I,2))
+"RTN","ZZKJSON3",7,0)
+ACT(X) Q $P("send^delete^link^merge^attach^disable",U,X+1)
+"RTN","ZZKJSON3",8,0)
+TYPE(F) ;name of a Kernel file, as the assembler knows it
+"RTN","ZZKJSON3",9,0)
+ N I,X
+"RTN","ZZKJSON3",10,0)
+ F I=1:1 S X=$P($T(TYPES+I),";;",2,9) Q:X=""  Q:$P(X,";")=F
+"RTN","ZZKJSON3",11,0)
+ Q $S(X]"":$P(X,";",2),1:"FILE "_F_" ENTRY")
+"RTN","ZZKJSON3",12,0)
+RTN ;routines
+"RTN","ZZKJSON3",13,0)
+ N C,FN,L,N,R,T,X,Z
+"RTN","ZZKJSON3",14,0)
+ S R="" F  S R=$O(@GR@("RTN",R)) Q:R=""!ERR  D
+"RTN","ZZKJSON3",15,0)
+ . S Z=$G(@GR@("RTN",R)),T=$$COMP("ROUTINE",R)
+"RTN","ZZKJSON3",16,0)
+ . S:+Z @T@("action")=$$ACT(+Z)
+"RTN","ZZKJSON3",17,0)
+ . I $P(Z,U,2)]"" S @T@("n")=+$P(Z,U,2)
+"RTN","ZZKJSON3",18,0)
+ . E  S @T@("hook")="true"
+"RTN","ZZKJSON3",19,0)
+ . S:$P(Z,U,4)]"" @T@("before")=$P(Z,U,4)
+"RTN","ZZKJSON3",20,0)
+ . Q:'$D(@GR@("RTN",R,1))
+"RTN","ZZKJSON3",21,0)
+ . S X=$G(@GR@("RTN",R,2,0)) I '($L(X,";")=7&($P(X,";",7)=BNUM)) S @T@("keepLine2")="true"
+"RTN","ZZKJSON3",22,0)
+ . E  S X=$P(X,";",1,6)
+"RTN","ZZKJSON3",23,0)
+ . S FN=$S($E(R)="%":"_"_$E(R,2,99),1:R)_".m" Q:'$$OPEN^ZZKJSON1(FN)
+"RTN","ZZKJSON3",24,0)
+ . F L=1:1:$O(@GR@("RTN",R,""),-1) W $S(L=2:X,1:$G(@GR@("RTN",R,L,0))),!
+"RTN","ZZKJSON3",25,0)
+ . D CLOSE^ZZKJSON1
+"RTN","ZZKJSON3",26,0)
+ Q
+"RTN","ZZKJSON3",27,0)
+KRN ;entries of Kernel files
+"RTN","ZZKJSON3",28,0)
+ N A,F,FL,I,N,NAME,NMV,T,TYPE,Z
+"RTN","ZZKJSON3",29,0)
+ S F=0 F  S F=$O(@GR@("KRN",F)) Q:'F!ERR  S TYPE=$$TYPE(F),I=0 F  S I=$O(@GR@("KRN",F,I)) Q:'I!ERR  D
+"RTN","ZZKJSON3",30,0)
+ . S FL=$G(@GR@("KRN",F,I,-1)),Z=$G(@GR@("KRN",F,I,0)),N=$P(FL,U,2),A=+FL
+"RTN","ZZKJSON3",31,0)
+ . S NMV=$S(N:$G(@GR@("BLD",BN,"KRN",F,"NM",N,0)),1:"")
+"RTN","ZZKJSON3",32,0)
+ . S NAME=$S(NMV]"":$P(NMV,U),F=8989.5:$P(Z,U,2)_$S($P(Z,U,3)]""&($P(Z,U,3)'=1):" ["_$P(Z,U,3)_"]",1:""),1:$P(Z,U))
+"RTN","ZZKJSON3",33,0)
+ . I $D(@TMP@("CB",TYPE,$E(NAME,1,200))) S Z=NAME F A=2:1 S NAME=Z_" #"_A Q:'$D(@TMP@("CB",TYPE,$E(NAME,1,200)))
+"RTN","ZZKJSON3",34,0)
+ . S Z=$G(@GR@("KRN",F,I,0)),A=+FL,T=$$COMP(TYPE,NAME)
+"RTN","ZZKJSON3",35,0)
+ . S:A @T@("action")=$$ACT(A) S:N @T@("n")=+N S:FL="" @T@("child")="true" S @T@("ien")=I
+"RTN","ZZKJSON3",36,0)
+ . S:$P(NMV,U,2)]"" @T@("file")=$P(NMV,U,2)
+"RTN","ZZKJSON3",37,0)
+ . I A=1!(A>3) S:Z'=$P(NMV,U) @T@("zero")=Z Q
+"RTN","ZZKJSON3",38,0)
+ . Q:'$$OPEN^ZZKJSON1($$FNAME^ZZKJSON1(TYPE,NAME))
+"RTN","ZZKJSON3",39,0)
+ . D ENT^ZZKJSON1($NA(@GR@("KRN",F,I)),F,TYPE,NAME),CLOSE^ZZKJSON1
+"RTN","ZZKJSON3",40,0)
+ Q
+"RTN","ZZKJSON3",41,0)
+LIST ;the build list, from which the assembler can rebuild the distribution
+"RTN","ZZKJSON3",42,0)
+ N A,B,CT,I,K,LV,N,NAME,S,T,V,X,Z
+"RTN","ZZKJSON3",43,0)
+ S B=$NA(@GR@("BLD",BN)),Z=$G(@B@(0)),NAME=$P(Z,U)
+"RTN","ZZKJSON3",44,0)
+ Q:'$$OPEN^ZZKJSON1($$FNAME^ZZKJSON1("BUILD",NAME))
+"RTN","ZZKJSON3",45,0)
+ D OB^ZZKJSON1(""),V^ZZKJSON1("name",NAME),V^ZZKJSON1("package",$P(Z,U,2)),N^ZZKJSON1("type",+$P(Z,U,3))
+"RTN","ZZKJSON3",46,0)
+ D V^ZZKJSON1("date",$P(Z,U,4)),V^ZZKJSON1("track",$P(Z,U,5)),V^ZZKJSON1("buildNumber",$G(@B@(6.3)))
+"RTN","ZZKJSON3",47,0)
+ I Z'=(NAME_U_$P(Z,U,2)_U_+$P(Z,U,3)_U_$P(Z,U,4)_U_$P(Z,U,5)) D V^ZZKJSON1("zero",Z)
+"RTN","ZZKJSON3",48,0)
+ S N=0 F I=0:0 S I=$O(@B@(1,I)) Q:'I  S N=I
+"RTN","ZZKJSON3",49,0)
+ D OA^ZZKJSON1("description") F I=1:1:N D V^ZZKJSON1("",$G(@B@(1,I,0)))
+"RTN","ZZKJSON3",50,0)
+ D CA^ZZKJSON1
+"RTN","ZZKJSON3",51,0)
+ I $D(@B@(1,0))#2,@B@(1,0)'=("^^"_N_U_N_U_$P(Z,U,4)_U) D V^ZZKJSON1("descriptionHeader",@B@(1,0))
+"RTN","ZZKJSON3",52,0)
+ F X="PRE^envCheck","INI^preInstall","INIT^postInstall" S I=$P(X,U),A(I)=$S($G(@GR@(I))]"":@GR@(I),1:$G(@B@(I))) D V^ZZKJSON1($P(X,U,2),A(I))
+"RTN","ZZKJSON3",53,0)
+ S CT=0 F X="PRE","INI","INIT" I $G(@B@(X))'=$G(@GR@(X)) D OB^ZZKJSON1("extra"):'CT D  S CT=1
+"RTN","ZZKJSON3",54,0)
+ . I $D(@B@(X))#2 D V^ZZKJSON1(X_" in build",@B@(X)) Q
+"RTN","ZZKJSON3",55,0)
+ . D N^ZZKJSON1(X_" in build","null")
+"RTN","ZZKJSON3",56,0)
+ D:CT CB^ZZKJSON1
+"RTN","ZZKJSON3",57,0)
+ D OA^ZZKJSON1("requiredBuilds") F I=0:0 S I=$O(@B@("REQB",I)) Q:'I  S X=$G(@B@("REQB",I,0)) D OB^ZZKJSON1(""),V^ZZKJSON1("name",$P(X,U)),V^ZZKJSON1("ifMissing",$P("warn^abort^abort-keep",U,$P(X,U,2)+1)),CB^ZZKJSON1
+"RTN","ZZKJSON3",58,0)
+ D CA^ZZKJSON1
+"RTN","ZZKJSON3",59,0)
+ ; listed in the build but not carried by the transport global
+"RTN","ZZKJSON3",60,0)
+ S K=0 F  S K=$O(@B@("KRN",K)) Q:'K  K N S I=0 D
+"RTN","ZZKJSON3",61,0)
+ . F A=1:1:+$G(@TMP@("C")) I @TMP@("C",A)=$$TYPE(K) S X=$G(@TMP@("C",A,2,"n")) S:X N(X)=1
+"RTN","ZZKJSON3",62,0)
+ . F  S I=$O(@B@("KRN",K,"NM",I)) Q:'I  I '$D(N(I)) S X=$G(@B@("KRN",K,"NM",I,0)) D
+"RTN","ZZKJSON3",63,0)
+ . . S T=$$COMP($$TYPE(K),$P(X,U)),@T@("n")=I,@T@("action")=$$ACT(+$P(X,U,3)),@T@("listedOnly")="true" S:$P(X,U,2)]"" @T@("file")=$P(X,U,2)
+"RTN","ZZKJSON3",64,0)
+ D OA^ZZKJSON1("components") F I=1:1:+$G(@TMP@("C")) S T=$NA(@TMP@("C",I,2)) D OB^ZZKJSON1("") D  D CB^ZZKJSON1
+"RTN","ZZKJSON3",65,0)
+ . D V^ZZKJSON1("type",@TMP@("C",I)),V^ZZKJSON1("name",@TMP@("C",I,1))
+"RTN","ZZKJSON3",66,0)
+ . S K="" F  S K=$O(@T@(K)) Q:K=""  D:"^n^hook^child^keepLine2^listedOnly^"[(U_K_U) N^ZZKJSON1(K,@T@(K)) D:"^n^hook^child^keepLine2^listedOnly^"'[(U_K_U) V^ZZKJSON1(K,@T@(K))
+"RTN","ZZKJSON3",67,0)
+ D CA^ZZKJSON1
+"RTN","ZZKJSON3",68,0)
+ S I=$O(@GR@("PKG",0)) I I D V^ZZKJSON1("packageIen",I),OB^ZZKJSON1("packageNodes"),SUB($NA(@GR@("PKG",I)),""),CB^ZZKJSON1
+"RTN","ZZKJSON3",69,0)
+ D V^ZZKJSON1("version",$G(@GR@("VER")))
+"RTN","ZZKJSON3",70,0)
+ I '($D(@GR@("MBREQ"))#2) D N^ZZKJSON1("requiredInMultiBuild","null")
+"RTN","ZZKJSON3",71,0)
+ E  I @GR@("MBREQ")'=0 D V^ZZKJSON1("requiredInMultiBuild",@GR@("MBREQ"))
+"RTN","ZZKJSON3",72,0)
+ D ORD,QUES,KFILES,LEFT
+"RTN","ZZKJSON3",73,0)
+ D V^ZZKJSON1("ien",BN),CB^ZZKJSON1,CLOSE^ZZKJSON1
+"RTN","ZZKJSON3",74,0)
+ Q
+"RTN","ZZKJSON3",75,0)
+SUB(R,P) ;every node below root R as key:value, keys starting with P
+"RTN","ZZKJSON3",76,0)
+ N I,L,Q,X
+"RTN","ZZKJSON3",77,0)
+ S L=$QL(R),Q=R F  S Q=$Q(@Q) Q:Q=""  Q:$NA(@Q,L)'=R  D
+"RTN","ZZKJSON3",78,0)
+ . S X="" F I=L+1:1:$QL(Q) S X=X_","_$$SB^ZZKJSON1($QS(Q,I))
+"RTN","ZZKJSON3",79,0)
+ . D V^ZZKJSON1(P_$E(X,$S(P="":2,1:1),$L(X)),@Q)
+"RTN","ZZKJSON3",80,0)
+ Q
+"RTN","ZZKJSON3",81,0)
+ORD ;install order of each type, as sent
+"RTN","ZZKJSON3",82,0)
+ N CT,F,I
+"RTN","ZZKJSON3",83,0)
+ S CT=0,I="" F  S I=$O(@GR@("ORD",I)) Q:I=""  S F=0 F  S F=$O(@GR@("ORD",I,F)) Q:'F  D OB^ZZKJSON1("installOrder"):'CT,V^ZZKJSON1(F,$G(@GR@("ORD",I,F))) S CT=1
+"RTN","ZZKJSON3",84,0)
+ D:CT CB^ZZKJSON1
+"RTN","ZZKJSON3",85,0)
+ Q
+"RTN","ZZKJSON3",86,0)
+QUES ;install questions, only where they differ from Kernel's standard ones
+"RTN","ZZKJSON3",87,0)
+ N CT,H,I,K,N,Q,QN,S,X
+"RTN","ZZKJSON3",88,0)
+ F I=1:1 S X=$P($T(STDQ+I),";;",2,99) Q:X=""  S N=$P(X,";"),H=$P($G(@GR@("BLD",BN,"QDEF")),U,I) D
+"RTN","ZZKJSON3",89,0)
+ . S S(N,0)=$P(X,";",2),S(N,"A")=$P(X,";",3),S(N,"B")=$S(H]"":H,1:$P(X,";",4)),S(N,"??")=$P(X,";",5),S(N,"M")="D "_N_"^XPDIQ"
+"RTN","ZZKJSON3",90,0)
+ S CT=0,Q=$NA(@GR@("QUES")),QN=Q F  S QN=$Q(@QN) Q:QN=""  Q:$NA(@QN,$QL(Q))'=Q  D
+"RTN","ZZKJSON3",91,0)
+ . S K="" F I=$QL(Q)+1:1:$QL(QN) S K=K_","_$$SB^ZZKJSON1($QS(QN,I))
+"RTN","ZZKJSON3",92,0)
+ . I $QL(QN)=($QL(Q)+2) S N=$QS(QN,$QL(QN)-1),I=$QS(QN,$QL(QN)) I $D(S(N,I)),S(N,I)=@QN Q
+"RTN","ZZKJSON3",93,0)
+ . D OB^ZZKJSON1("questions"):'CT,V^ZZKJSON1($E(K,2,999),@QN) S CT=1
+"RTN","ZZKJSON3",94,0)
+ S N="" F  S N=$O(S(N)) Q:N=""  S I="" F  S I=$O(S(N,I)) Q:I=""  I '$D(@Q@(N,I)) D OB^ZZKJSON1("questions"):'CT,N^ZZKJSON1($$SB^ZZKJSON1(N)_","_$$SB^ZZKJSON1(I),"null") S CT=1
+"RTN","ZZKJSON3",95,0)
+ D:CT CB^ZZKJSON1
+"RTN","ZZKJSON3",96,0)
+ Q
+"RTN","ZZKJSON3",97,0)
+KFILES ;Kernel files in the build, only where the list is not the usual one
+"RTN","ZZKJSON3",98,0)
+ N A,CT,H,I,S,X
+"RTN","ZZKJSON3",99,0)
+ F X=.4,.401,.402,.403,.5,.84,3.6,3.8,9.2,9.8,19,19.1,101,409.61,771,779.2,870,8989.51,8989.52,8994 S S(X)=""
+"RTN","ZZKJSON3",100,0)
+ F I=1:1:+$G(@TMP@("C")) I @TMP@("C",I)'="FILE",'$D(@TMP@("C",I,2,"child")) S X=$$NUM(@TMP@("C",I)) S:X S(X)=""
+"RTN","ZZKJSON3",101,0)
+ S (A,CT,X)=0 F  S X=$O(@GR@("BLD",BN,"KRN",X)) Q:'X  I $D(@GR@("BLD",BN,"KRN",X,0))#2 S CT=CT+1 S:'$D(S(X)) A=1 K S(X)
+"RTN","ZZKJSON3",102,0)
+ I A!$D(S) D OA^ZZKJSON1("kernelFiles") D  D CA^ZZKJSON1
+"RTN","ZZKJSON3",103,0)
+ . S X=0 F  S X=$O(@GR@("BLD",BN,"KRN",X)) Q:'X  I $D(@GR@("BLD",BN,"KRN",X,0))#2 D V^ZZKJSON1("",X)
+"RTN","ZZKJSON3",104,0)
+ S H=$G(@GR@("BLD",BN,"KRN",0)) I H]"",H'=("^9.67PA^779.2^"_CT) D V^ZZKJSON1("kernelHeader",H)
+"RTN","ZZKJSON3",105,0)
+ Q
+"RTN","ZZKJSON3",106,0)
+NUM(T) ;file number of a type
+"RTN","ZZKJSON3",107,0)
+ N I,X F I=1:1 S X=$P($T(TYPES+I),";;",2,9) Q:X=""  Q:$P(X,";",2)=T
+"RTN","ZZKJSON3",108,0)
+ Q $S(X]"":+X,1:+$P(T,"FILE ",2))
+"RTN","ZZKJSON3",109,0)
+LEFT ;whatever else the build carries
+"RTN","ZZKJSON3",110,0)
+ N CT,K,KEY,R,X
+"RTN","ZZKJSON3",111,0)
+ S CT=0,R=$NA(@GR@("BLD",BN)),K="" F  S K=$O(@R@(K)) Q:K=""  D
+"RTN","ZZKJSON3",112,0)
+ . I "^0^1^4^6.3^KRN^REQB^PRE^INI^INIT^"[(U_K_U) Q
+"RTN","ZZKJSON3",113,0)
+ . D KEEP(R,K,"""BLD"",*,"_$$SB^ZZKJSON1(K))
+"RTN","ZZKJSON3",114,0)
+ S R=GR,K="" F  S K=$O(@R@(K)) Q:K=""  D
+"RTN","ZZKJSON3",115,0)
+ . I "~BLD~RTN~KRN~PKG~VER~MBREQ~ORD~QUES~PRE~INI~INIT~FIA~^DIC~^DD~SEC~UP~IX~KEY~KEYPTR~PGL~DATA~FRV1~FRVL~FRV1K~"[("~"_K_"~") Q
+"RTN","ZZKJSON3",116,0)
+ . D KEEP(R,K,$$SB^ZZKJSON1(K))
+"RTN","ZZKJSON3",117,0)
+ D:CT CB^ZZKJSON1
+"RTN","ZZKJSON3",118,0)
+ Q
+"RTN","ZZKJSON3",119,0)
+KEEP(R,K,KEY) ;
+"RTN","ZZKJSON3",120,0)
+ D OB^ZZKJSON1("nodes"):'CT S CT=1
+"RTN","ZZKJSON3",121,0)
+ I $D(@R@(K))#2 D V^ZZKJSON1(KEY,@R@(K))
+"RTN","ZZKJSON3",122,0)
+ D SUB($NA(@R@(K)),KEY)
+"RTN","ZZKJSON3",123,0)
+ Q
+"RTN","ZZKJSON3",124,0)
+STDQ ;;Kernel's own questions, which the assembler adds by itself
+"RTN","ZZKJSON3",125,0)
+ ;;XPF1;Y;Shall I write over your |FLAG| File;YES;^D REP^XPDH
+"RTN","ZZKJSON3",126,0)
+ ;;XPF2;Y;Want my data |FLAG| yours;YES;^D DTA^XPDH
+"RTN","ZZKJSON3",127,0)
+ ;;XPI1;YO;Want KIDS to INHIBIT LOGONs during the install;NO;^D INHIBIT^XPDH
+"RTN","ZZKJSON3",128,0)
+ ;;XPM1;PO^VA(200,:EM;Enter the Coordinator for Mail Group '|FLAG|';;^D MG^XPDH
+"RTN","ZZKJSON3",129,0)
+ ;;XPO1;Y;Want KIDS to Rebuild Menu Trees Upon Completion of Install;NO;^D MENU^XPDH
+"RTN","ZZKJSON3",130,0)
+ ;;XPZ1;Y;Want to DISABLE Scheduled Options, Menu Options, and Protocols;NO;^D OPT^XPDH
+"RTN","ZZKJSON3",131,0)
+ ;;XPZ2;Y;Want to MOVE routines to other CPUs;NO;^D RTN^XPDH
+"RTN","ZZKJSON3",132,0)
+ ;;
+"RTN","ZZKJSON3",133,0)
+TYPES ;;
+"RTN","ZZKJSON3",134,0)
+ ;;9.8;ROUTINE
+"RTN","ZZKJSON3",135,0)
+ ;;9.2;HELP FRAME
+"RTN","ZZKJSON3",136,0)
+ ;;3.6;BULLETIN
+"RTN","ZZKJSON3",137,0)
+ ;;19.1;SECURITY KEY
+"RTN","ZZKJSON3",138,0)
+ ;;.5;FUNCTION
+"RTN","ZZKJSON3",139,0)
+ ;;.4;PRINT TEMPLATE
+"RTN","ZZKJSON3",140,0)
+ ;;.401;SORT TEMPLATE
+"RTN","ZZKJSON3",141,0)
+ ;;.402;INPUT TEMPLATE
+"RTN","ZZKJSON3",142,0)
+ ;;.403;FORM
+"RTN","ZZKJSON3",143,0)
+ ;;.84;DIALOG
+"RTN","ZZKJSON3",144,0)
+ ;;3.8;MAIL GROUP
+"RTN","ZZKJSON3",145,0)
+ ;;870;HL LOGICAL LINK
+"RTN","ZZKJSON3",146,0)
+ ;;771;HL7 APPLICATION PARAMETER
+"RTN","ZZKJSON3",147,0)
+ ;;101;PROTOCOL
+"RTN","ZZKJSON3",148,0)
+ ;;8994;REMOTE PROCEDURE
+"RTN","ZZKJSON3",149,0)
+ ;;409.61;LIST TEMPLATE
+"RTN","ZZKJSON3",150,0)
+ ;;19;OPTION
+"RTN","ZZKJSON3",151,0)
+ ;;8994.2;REMOTE APPLICATION CRC
+"RTN","ZZKJSON3",152,0)
+ ;;8989.51;PARAMETER DEFINITION
+"RTN","ZZKJSON3",153,0)
+ ;;8989.52;PARAMETER TEMPLATE
+"RTN","ZZKJSON3",154,0)
+ ;;779.2;HLO APPLICATION REGISTRY
+"RTN","ZZKJSON3",155,0)
+ ;;8993;XULM LOCK DICTIONARY
+"RTN","ZZKJSON3",156,0)
+ ;;1.62;POLICY FUNCTION
+"RTN","ZZKJSON3",157,0)
+ ;;1.6;POLICY
+"RTN","ZZKJSON3",158,0)
+ ;;1.61;APPLICATION ACTION
+"RTN","ZZKJSON3",159,0)
+ ;;1.5;ENTITY
+"RTN","ZZKJSON3",160,0)
+ ;;.404;BLOCK
+"RTN","ZZKJSON3",161,0)
+ ;;8989.5;PARAMETER VALUE
+"RTN","ZZKJSON3",162,0)
+ ;;
+"VER")
+8.0^22.2
+**END**
+**END**

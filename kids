@@ -1,0 +1,88 @@
+#!/usr/bin/env node
+'use strict';
+const fs = require('fs'), path = require('path'), K = require('./lib/kids.js');
+K.setLabels(JSON.parse(fs.readFileSync(path.join(__dirname, 'lib/labels.json'))));
+const HELP = `kids: extract, build and compare VistA KIDS distributions without a VistA database
+
+  kids extract <source...> -o <dir>        split into readable component files + builds/*.json
+  kids build <dir> [build name...] -o X.KID assemble; several names make a multi-build distribution
+  kids compare <A> <B> [-v] [--all] [--exit-code]
+                                           component by component; -v shows every changed field and line
+  kids history <source...> [--only TEXT]   versions of every component across many sources
+  kids patch <A> <B> -n PKG*1.0*1 -o X.KID a build holding only what turns A into B
+  kids verify <source...>                  checksums, missing components, broken RPC and hook tags
+  kids cat <file.KID>                      readable text (use as a git textconv for *.KID)
+  kids open [source...]                    the visual app, on http://localhost:8094
+
+A source is a .KID file, an extracted folder, a folder of .m routines, .zwr global exports
+(for example a VistA-M checkout), a %RO file, or any folder holding a mix.
+Builds are written only when there are no errors; --force overrides.`;
+const argv = process.argv.slice(2), cmd = argv.shift(), pos = [], op = {};
+const VAL = { '-o': 'out', '-n': 'name', '--only': 'only', '--port': 'port', '--comment': 'comment' };
+for (let i = 0; i < argv.length; i++) { const a = argv[i]; if (VAL[a]) { op[VAL[a]] = argv[++i]; if (op[VAL[a]] === undefined) die(a + ' needs a value'); } else if (a[0] === '-') op[a.replace(/^-+/, '')] = true; else pos.push(a); }
+function die(m, c = 2) { console.error('kids: ' + m); process.exit(c); }
+const OK = /\.(kids?|m|zwr|ro|rtn|rsa|vista|file|json)$/i;
+function read(p) {
+  if (!fs.existsSync(p)) die('no such file or folder: ' + p);
+  const out = []; (function w(x) { const st = fs.statSync(x); if (st.isDirectory()) { for (const e of fs.readdirSync(x).sort()) if (e[0] !== '.' && e !== 'node_modules') w(path.join(x, e)); } else if (OK.test(x) || x === p) out.push({ path: x, text: fs.readFileSync(x, 'latin1') }); })(p);
+  return out;
+}
+const say = w => w.forEach(x => console.error('  ! ' + x));
+function open(p) { const r = K.load(read(p), path.basename(p)); say(r.warnings); if (!r.sources.length) die('nothing recognisable in ' + p); return r.sources; }
+/* one side of a comparison: several builds in one place merge, later ones winning */
+function side(p) { const s = open(p).filter((x, i, a) => a.length === 1 || x.kind !== 'library' || true); if (s.length === 1) return s[0]; const m = new Map(); for (const x of s) for (const [k, c] of x.comps) m.set(k, c); return { name: path.basename(p), comps: m, def: s[s.length - 1].def }; }
+const tty = process.stdout.isTTY, col = (n, s) => tty ? `\x1b[${n}m${s}\x1b[0m` : s;
+const write = (f, t) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, t, 'latin1'); };
+function finish(r, out) { r.warnings.forEach(w => console.error('  ! ' + w)); r.errors.forEach(e => console.error('  x ' + e)); if (r.errors.length && !op.force) die(`${r.errors.length} error${r.errors.length > 1 ? 's' : ''}, nothing written`, 1); write(out, r.text); console.log(`${out}: ${r.builds.map(b => b.name).join(', ')}, ${r.builds.reduce((n, b) => n + b.nodes.length, 0)} nodes`); }
+const show = { ' ': 0, '-': 31, '+': 32, '~': 33 };
+function detail(a, b) {
+  const d = K.diff(a, b), o = [];
+  if (d.kind === 'lines') { let last = -9; d.lines.forEach((l, i) => { if (l.op !== ' ' ) { if (i > last + 1) o.push(col(36, `    @ line ${l.b || l.a}`)); last = i; o.push(col(show[l.op], `    ${l.op} ${l.text}`)); } }); }
+  else for (const f of d.fields) { if (f.op === ' ' || f.noise && !op.all) continue; if (f.text) { o.push(`    ${f.label}`); f.text.forEach(l => l.op !== ' ' && o.push(col(show[l.op], `      ${l.op} ${l.text}`))); } else o.push(`    ${f.label}: ${f.a === undefined ? '' : col(31, f.a)}${f.op === '~' ? ' -> ' : ''}${f.b === undefined ? '' : col(32, f.b)}`); }
+  return o.join('\n');
+}
+switch (cmd) {
+  case 'extract': {
+    if (!pos.length || !op.out) die('usage: kids extract <source...> -o <dir>');
+    const wrote = new Map(); let n = 0;
+    for (const s of pos.flatMap(open)) {
+      for (const c of new Set(s.all)) { const p = K.pathOf(c), t = K.toText(c); if (wrote.has(p) && wrote.get(p) !== t) console.error(`  ! ${p}: ${s.name} replaces an earlier version`); wrote.set(p, t); }
+      if (s.def) { write(path.join(op.out, K.defPath(s.name)), JSON.stringify(s.def, null, 1) + '\n'); n++; }
+    }
+    for (const [p, t] of wrote) write(path.join(op.out, p), t);
+    console.log(`${op.out}: ${wrote.size} components, ${n} build definition${n === 1 ? '' : 's'}`); break;
+  }
+  case 'build': {
+    if (!pos.length || !op.out) die('usage: kids build <dir> [build name...] -o X.KID');
+    const src = open(pos[0]), defs = src.filter(s => s.def), want = pos.slice(1);
+    const pick = want.length ? want.map(n => defs.find(d => d.name === n) || die(`no definition for ${n}. Found: ${defs.map(d => d.name).join(', ')}`)) : defs;
+    if (!pick.length) die('no build definitions in ' + pos[0]); if (pick.length > 1 && !want.length) die('several builds here, name one: ' + defs.map(d => d.name).join(', '));
+    const F = new Map(pick.map(p => [p.def, K.finder(p.all)])); const all = K.finder(pick.flatMap(p => p.all));
+    finish(K.build(pick.map(p => p.def), pick.length === 1 ? F.get(pick[0].def) : all, { comment: op.comment }), op.out); break;
+  }
+  case 'compare': {
+    if (pos.length !== 2) die('usage: kids compare <A> <B>');
+    const [A, B] = pos.map(side), n = {}; let t = '';
+    for (const r of K.matrix([A, B])) { const [a, b] = r.cells.map(c => c && c.comp), st = K.status(a, b); n[st] = (n[st] || 0) + 1; if (st === 'same' || st === 'cosmetic' && !op.all) continue; const T = K.typeName(r.type); if (T !== t) console.log(col(1, t = T)); console.log('  ' + col({ added: 32, removed: 31, changed: 33 }[st] || 90, st.padEnd(9)) + r.name); if (op.v && st === 'changed') console.log(detail(a, b)); }
+    console.log(['same', 'cosmetic', 'changed', 'added', 'removed'].map(k => `${n[k] || 0} ${k}`).join(', '));
+    if (op['exit-code'] && (n.changed || n.added || n.removed)) process.exitCode = 1; break;
+  }
+  case 'history': {
+    const s = pos.flatMap(open); if (!s.length) die('usage: kids history <source...>');
+    for (const r of K.matrix(s)) { if (op.only && !r.id.includes(op.only.toUpperCase())) continue; if (!op.only && r.versions < 2) continue; console.log(col(1, r.id) + `  ${r.versions} version${r.versions > 1 ? 's' : ''}`); r.cells.forEach((c, i) => c && console.log(`    ${String.fromCharCode(65 + c.version % 26)}  ${s[i].name}`)); } break;
+  }
+  case 'patch': {
+    if (pos.length !== 2 || !op.name || !op.out) die('usage: kids patch <A> <B> -n PKG*1.0*1 -o X.KID');
+    const p = K.patchFrom(side(pos[0]), side(pos[1]), op.name); if (!p.def.components.length) die('A and B have the same components, nothing to patch', 1);
+    finish(K.build([p.def], K.finder(p.comps), { comment: op.comment }), op.out); break;
+  }
+  case 'verify': {
+    let bad = 0; for (const s of pos.flatMap(open)) { if (!s.def) { console.log(`${s.name}: ${s.comps.size} components, no build definition`); continue; } const r = K.assemble(s.def, K.finder(s.all)); console.log(`${s.name}: ${r.errors.length ? col(31, r.errors.length + ' errors') : col(32, 'ok')}, ${r.nodes.length} nodes, ${r.warnings.length} warnings`); say(r.warnings); r.errors.forEach(e => console.log('  x ' + e)); bad += r.errors.length; } process.exitCode = bad ? 1 : 0; break;
+  }
+  case 'cat': for (const s of open(pos[0] || die('usage: kids cat <file>'))) { console.log(`=== ${s.name}`); for (const c of s.comps.values()) { console.log(`\n--- ${K.cid(c)}`); if (c.type === K.RTN) console.log(c.lines.join('\n')); else for (const r of K.rows(c)) console.log(`${r.label}: ${r.value}`); } } break;
+  case 'open': {
+    const http = require('http'), web = path.join(__dirname, 'web'), T = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.css': 'text/css' }, port = +op.port || 8094, mine = pos.flatMap(read);
+    http.createServer((q, s) => { let u = decodeURIComponent(q.url.split('?')[0]); if (u === '/') u = '/index.html'; if (u === '/samples.json' && mine.length) { s.writeHead(200, { 'content-type': 'application/json' }); return s.end(JSON.stringify(mine)); } const f = [path.join(web, u), path.join(__dirname, 'lib', u)].find(x => (x.startsWith(web + path.sep) || x.startsWith(path.join(__dirname, 'lib') + path.sep)) && fs.existsSync(x) && fs.statSync(x).isFile()); if (!f) { s.writeHead(404); return s.end(); } s.writeHead(200, { 'content-type': (T[path.extname(f)] || 'application/octet-stream') + '; charset=utf-8' }); fs.createReadStream(f).pipe(s); }).listen(port, '127.0.0.1', () => console.log(`KIDS Assembler: http://localhost:${port}`)); break;
+  }
+  default: console.log(HELP); process.exitCode = cmd && cmd !== 'help' && cmd !== '--help' ? 2 : 0;
+}
